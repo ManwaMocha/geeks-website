@@ -37,12 +37,10 @@ nav a {
   margin: 0 20px;
   font-weight: 600;
   font-size: 18px;
-  letter-spacing:normal ;
-
+  letter-spacing: 2px;
 }
 
 nav a:hover {
-    color: #ff6347;
-    text-decoration: underline;
+  color: #ff6347;
+  text-decoration: underline;
 }
-
